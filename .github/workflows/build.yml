@@ -25,7 +25,8 @@ jobs:
         run: |
           mkdir -p www
           cp index.html www/
-
+          cp *.webp www/
+  
       - name: Make logo files
         run: |
           sudo apt-get update
